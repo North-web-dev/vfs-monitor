@@ -272,6 +272,19 @@ Main constants live in `multi_auto_run.py`:
 
 ---
 
+## Contributing
+
+This project is **actively developed and running at scale**. We are iterating on
+it full-time and are looking for extra hands and fresh ideas — resilient
+cluster polling, proxy strategy and residential routing, TLS/browser
+fingerprinting, Cloudflare/Turnstile handling, and infrastructure.
+
+If you have experience, data, or an idea that would make it better, we want to
+hear it — **all proposals considered**. Open an issue or a pull request, or reach
+us directly at **Vakavaka1212@proton.me**.
+
+---
+
 ## Disclaimer
 
 This project is published for **educational and research purposes** — to
