@@ -43,6 +43,7 @@
 - 📲 **Оповещения в 3 канала** — Telegram (broadcast + бот-команды), плюс расширяемый `notifier.py`.
 - 🎯 **Центральный конфиг целей** (`target.py`) — пресеты по странам/центрам, одно место для настройки.
 - ⚡ **Авто-бронь** — опциональный `instant_book` ловит и бронирует пойманный слот.
+- 🧑‍💻 **Лицевая проверка (liveness) — 2 режима** под разные задачи и возможности агентства: лёгкий режим под поток/минимум ресурсов и усиленный режим под строгие центры. Выбираешь под свою нагрузку.
 
 ---
 
@@ -110,6 +111,7 @@ A sniper for **VFS Global** appointment slots. It sits on the `lift-api.vfsgloba
 - 📲 **3-channel notifications** — Telegram (broadcast + bot commands) plus an extensible `notifier.py`.
 - 🎯 **Central target config** (`target.py`) — country/center presets, one place to tune.
 - ⚡ **Auto-book** — optional `instant_book` catches and books a caught slot.
+- 🧑‍💻 **Liveness / face check — 2 modes** for different tasks and agency capabilities: a light mode for throughput / minimal resources and a hardened mode for strict centers. Pick the one that fits your load.
 
 ### 📦 What's included
 
