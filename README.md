@@ -10,6 +10,8 @@ a pool of accounts and sends a Telegram alert when a date opens up.
 It is designed to run across several independent nodes at once — each node holds
 its own subset of accounts, uses its own set of residential proxies, and runs on
 its own cadence. If one node dies, the others keep watching the same categories.
+
+> 💼 **Also for sale** — a ready-to-run version with setup help. See [Buy](#buy).
 Alerts are deduplicated by slot date.
 
 ---
@@ -272,6 +274,15 @@ Main constants live in `multi_auto_run.py`:
 
 ---
 
+## Buy
+
+Besides this open-source code, the bot is **also for sale** — a ready-to-run version with installation help.
+Email **git.webdev.tool@gmail.com** for price and details.
+
+Бот также **продаётся** — готовая к запуску версия с помощью в установке. Цена и детали: **git.webdev.tool@gmail.com**.
+
+---
+
 ## Contributing
 
 This project is **actively developed and running at scale**. We are iterating on
@@ -281,7 +292,7 @@ fingerprinting, Cloudflare/Turnstile handling, and infrastructure.
 
 If you have experience, data, or an idea that would make it better, we want to
 hear it — **all proposals considered**. Open an issue or a pull request, or reach
-us directly at **Vakavaka1212@proton.me**.
+us directly at **git.webdev.tool@gmail.com**.
 
 ---
 

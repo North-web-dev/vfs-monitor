@@ -25,5 +25,5 @@ account + RU residential proxies): the executor rewrite in `instant_book.py`
 
 ---
 
-Have an improvement or an idea? Open a PR or reach us at **Vakavaka1212@proton.me**
+Have an improvement or an idea? Open a PR or reach us at **git.webdev.tool@gmail.com**
 — all proposals considered.
