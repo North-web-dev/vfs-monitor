@@ -11,7 +11,7 @@ It is designed to run across several independent nodes at once — each node hol
 its own subset of accounts, uses its own set of residential proxies, and runs on
 its own cadence. If one node dies, the others keep watching the same categories.
 
-> 💼 **Also for sale** — a ready-to-run version with setup help. See [Buy](#buy).
+> 💼 **Also for sale** — a ready-to-run **current version with all the latest updates**. See the [purchase page → BUY.md](BUY.md).
 Alerts are deduplicated by slot date.
 
 ---
@@ -276,10 +276,14 @@ Main constants live in `multi_auto_run.py`:
 
 ## Buy
 
-Besides this open-source code, the bot is **also for sale** — a ready-to-run version with installation help.
+Besides this open-source code, the bot is **also for sale** — a ready-to-run **current version with all the latest updates**, with installation help.
+
+**➡️ Full purchase page: [BUY.md](BUY.md)** (features, what's included, contact).
+
 Email **git.webdev.tool@gmail.com** for price and details.
 
-Бот также **продаётся** — готовая к запуску версия с помощью в установке. Цена и детали: **git.webdev.tool@gmail.com**.
+Бот также **продаётся** — **актуальная версия** со всеми последними апдейтами, готовая к запуску, с помощью в установке.
+**➡️ Страница покупки: [BUY.md](BUY.md)** (функционал, комплектация, связь). Цена и детали: **git.webdev.tool@gmail.com**.
 
 ---
 
