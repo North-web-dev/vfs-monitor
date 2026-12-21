@@ -16,6 +16,15 @@ Alerts are deduplicated by slot date.
 
 ---
 
+## Current work
+
+Active now: **Egypt (Cairo)** visa-centre appointment notifications.
+Open to similar monitoring/notification projects for other centres and regions.
+
+Contact: **git.webdev.tool@gmail.com**
+
+---
+
 ## How it works
 
 Each node reaches the API through its own residential proxy (country pinned to
